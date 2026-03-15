@@ -25,7 +25,7 @@ const Navbar = () => {
   ];
 
   return (
-    <header className="w-full border-b border-pink-100 bg-white/90 backdrop-blur-md sticky top-0 z-50 border-b-pink-300">
+    <header className="w-full border-b border-pink-100 bg-white/90 backdrop-blur-md sticky top-0 z-50 shadow-md">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <nav className="flex h-20 items-center justify-between">
           {/* Logo */}
@@ -68,7 +68,7 @@ const Navbar = () => {
 
           {/* Menu */}
           <ul
-            className={`absolute left-0 top-20 w-full bg-white shadow-lg transition lg:shadow-none
+            className={`absolute left-0 top-20 w-full shadow-lg transition lg:shadow-none
             lg:static lg:flex lg:w-auto lg:items-center lg:gap-3
             ${isToggleOpen ? "block" : "hidden"} lg:block`}
           >

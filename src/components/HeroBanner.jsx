@@ -1,4 +1,6 @@
+import { MessageCircle } from "lucide-react";
 import React, { useRef, useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 
 const HeroBanner = () => {
   const containerRef = useRef(null);
@@ -113,7 +115,7 @@ const HeroBanner = () => {
             <div
               className={`w-full md:w-1/2 h-1/2 md:h-full flex items-center justify-center p-8 ${sec.bg}`}
             >
-              <div className="max-w-lg animate-[float_6s_ease-in-out_infinite]">
+              <div className="max-w-lg float-animation">
                 <span className="text-neutral-400 tracking-wider text-sm font-mono">
                   {sec.id} / VISION
                 </span>
@@ -126,9 +128,16 @@ const HeroBanner = () => {
                   {sec.desc}
                 </p>
 
-                <button className="mt-8 px-6 py-3 bg-white/10 hover:bg-white/20 rounded-full text-sm font-medium transition-all duration-300 hover:tracking-wider">
-                  Explore More →
-                </button>
+                <Link   to="javascrip:;" class=" mt-5 relative cursor-pointer py-3 px-6 text-center font-barlow inline-flex justify-center text-base text-white rounded-lg border-solid transition-transform duration-300 ease-in-out group outline-offset-4 focus:outline focus:outline-2 focus:outline-white focus:outline-offset-4 overflow-hidden">
+                  <MessageCircle className="mr-2" /> <span class="relative z-20"> Get in Touch</span>
+
+                  <span class="absolute left-[-75%] top-0 h-full w-[50%] bg-white/20 rotate-12 z-10 blur-lg group-hover:left-[125%] transition-all duration-1000 ease-in-out"></span>
+
+                  <span class="w-1/2 drop-shadow-3xl transition-all duration-300 block border-[#D4EDF9] absolute h-[20%] rounded-tl-lg border-l-2 border-t-2 top-0 left-0"></span>
+                  <span class="w-1/2 drop-shadow-3xl transition-all duration-300 block border-[#D4EDF9] absolute group-hover:h-[90%] h-[60%] rounded-tr-lg border-r-2 border-t-2 top-0 right-0"></span>
+                  <span class="w-1/2 drop-shadow-3xl transition-all duration-300 block border-[#D4EDF9] absolute h-[60%] group-hover:h-[90%] rounded-bl-lg border-l-2 border-b-2 left-0 bottom-0"></span>
+                  <span class="w-1/2 drop-shadow-3xl transition-all duration-300 block border-[#D4EDF9] absolute h-[20%] rounded-br-lg border-r-2 border-b-2 right-0 bottom-0"></span>
+                </Link>
               </div>
             </div>
           </section>

@@ -4,13 +4,18 @@ import HeroBanner from './components/HeroBanner.jsx'
 
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
+import Aboutus from './components/Aboutus.jsx';
+import Services from './components/Services.jsx';
+import Gallery from './components/Gallery.jsx';
 
 const App = () => {
   return (
     <div>
       <Navbar />
       <HeroBanner />
-      <div className='w-full h-screen bg-indigo-200'></div>
+      <Aboutus />
+      <Services />
+      <Gallery />
     </div>
   )
 }
