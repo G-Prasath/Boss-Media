@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+@import "tailwindcss";
+
+/* 🎨 Color Variables */
+:root {
+  --color-primary: #facc15;
+  --color-secondary: #0f172a;
+  --color-accent: #1f2937;
+}
+
+/* 🎨 Theme Variables */
+@theme {
+  --font-inter: "Inter", sans-serif;
+  --font-josefin: "Josefin Sans", sans-serif;
+  --font-dancing: "Dancing Script", cursive;
+}
+
+
+/* 🌍 Default Base Styles */
+@layer base {
+  body {
+    font-family: var(--font-inter);
+  }
+}
+
+
+/* 🧩 Custom Utilities */
+@layer utilities {
+  .font-inter {
+    font-family: var(--font-inter);
+  }
+
+  .font-josefin {
+    font-family: var(--font-josefin);
+  }
+
+  .font-dancing {
+    font-family: var(--font-dancing);
+  }
+}
+
+/* Hero Banner Style  */
+/* Hide scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
